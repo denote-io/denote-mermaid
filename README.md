@@ -47,7 +47,7 @@ Published versions are immutable. To release a change:
 ## History
 
 This plugin was developed in `plugins/mermaid` of
-[mbianchidev/denote](https://github.com/mbianchidev/denote), whose history for
+[denote-io/denote](https://github.com/denote-io/denote), whose history for
 this directory is preserved here. `releases.json` records every version
 published from that repository, with its source commit there, original asset
 URL, size, and SHA-256 digest.
@@ -55,7 +55,7 @@ URL, size, and SHA-256 digest.
 [v0.3.0](https://github.com/denote-io/denote-mermaid/releases/tag/v0.3.0) republishes the identical archive Denote
 already offers (`c1fcb78c9404c375a98b778c865417cac72863096d09fc49ae3d86574b71cf65`, 317860 bytes),
 built from source commit `ee115d51b2b3dc4d941d5abfd16ed1e2c2054dbe` in
-mbianchidev/denote. The source in this repository is unchanged from that commit.
+denote-io/denote. The source in this repository is unchanged from that commit.
 
 That archive was built against the plugin SDK as of its source commit, which
 predates SDK v0.1.0. Rebuilding with SDK v0.1.0 therefore produces different
