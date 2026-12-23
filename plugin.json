@@ -6,10 +6,10 @@
   "description": "Render local Mermaid fenced blocks in Markdown rich view with strict source and SVG safety boundaries.",
   "publisher": {
     "name": "Denote",
-    "url": "https://github.com/mbianchidev/denote"
+    "url": "https://github.com/denote-io/denote"
   },
   "license": "MIT AND ISC",
-  "repository": "https://github.com/mbianchidev/denote",
+  "repository": "https://github.com/denote-io/denote-mermaid",
   "icon": "icon.svg",
   "category": "diagrams-visualization",
   "compatibility": {
