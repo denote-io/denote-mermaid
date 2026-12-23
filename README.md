@@ -55,7 +55,7 @@ URL, size, and SHA-256 digest.
 [v0.3.0](https://github.com/denote-io/denote-mermaid/releases/tag/v0.3.0) republishes the identical archive Denote
 already offers (`c1fcb78c9404c375a98b778c865417cac72863096d09fc49ae3d86574b71cf65`, 317860 bytes),
 built from source commit `ee115d51b2b3dc4d941d5abfd16ed1e2c2054dbe` in
-denote-io/denote. The source in this repository is unchanged from that commit.
+denote-io/denote. The source of that version is unchanged from that commit.
 
 That archive was built against the plugin SDK as of its source commit, which
 predates SDK v0.1.0. Rebuilding with SDK v0.1.0 therefore produces different
